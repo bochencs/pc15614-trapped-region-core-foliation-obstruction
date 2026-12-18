@@ -1,0 +1,14 @@
+=== Lean 4.35.0 (-DwarningAsError=true) ===
+'ThreeRegions.hit_after_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRegions.connected_after_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRegions.tails_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRegions.radial_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRegions.transition_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRegions.switch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRegions.conformal_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python Offline Verifier (python3 -I -B verify_pc15614.py) ===
+PASS 96 exact four-metric jets and conformal transforms, 288 null directions
+PASS exact mass and radius bounds, 10000 rational transition and switch tests
+PASS 14010 connected-link graph cuts, 6730 disconnected countercontrols
+PASS finite three-region separation obstruction and negative controls
